@@ -4,6 +4,8 @@
 ☘️ kromers nail ~ her favourite angel (⁠ ⁠˘⁠ ⁠³⁠˘⁠)⁠♥
 
   
+  🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐
+  
   kromer - limbus company VOIDSHARING!! 🌹yume/raiko ( or riako i forgot how it's spelt)
   
   !! this also means kromers simps, yumes, fictionkins and 1# fans DNI!! !! ⊙⁠﹏⁠⊙
@@ -15,7 +17,7 @@ also,, you should play money for girls: amortised 👀 holy bewa...
 
 🌾 h3,h3m / vae, vaer or he, him. 🪵
  😢 suspecting AVPD...I might be awkward, I apologise!! •́⁠ ⁠ ⁠‿⁠ ⁠,⁠•̀
-dioda fullfic/irl, (⁠◔⁠‿⁠◔⁠) doubles dni strictly!! 🙂‍↔️ 
+dioda fullfic/irl, (⁠◔⁠‿⁠◔⁠) doubles dni strictly!! 🐌
 
   🌖 : int freely!! im happy with people being friends with me (⁠.⁠ ⁠❛⁠ ⁠ᴗ⁠ ⁠❛⁠.⁠) !! 🍃
 basic dni criteria!! , don't walk up or interact with me or even c+h if I'm a Kromer pony and you're wearing a Sinclair one with intentions that are mad weird...tis has happened before...😒
